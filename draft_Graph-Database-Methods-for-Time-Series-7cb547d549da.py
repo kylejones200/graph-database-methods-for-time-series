@@ -5,17 +5,17 @@
 import matplotlib.pyplot as plt
 import networkx as nx
 
-CREATE (:Time {timestamp: "2023-01-01T00:00", value: 100})-[:NEXT]->(:Time {timestamp: "2023-01-01T01:00", value: 102})
-CREATE (:Sensor {id: "Sensor1"})-[:MEASURES]->(:Time {timestamp: "2023-01-01T00:00"});
+# CREATE (:Time {timestamp: "2023-01-01T00:00", value: 100})-[:NEXT]->(:Time {timestamp: "2023-01-01T01:00", value: 102})
+# CREATE (:Sensor {id: "Sensor1"})-[:MEASURES]->(:Time {timestamp: "2023-01-01T00:00"});
 
-MATCH (t:Time)
-WHERE t.value > 110
-RETURN t.timestamp, t.value
+# MATCH (t:Time)
+# WHERE t.value > 110
+# RETURN t.timestamp, t.value
 
-SELECT time_series_id, AVG(value) as avg_value, MAX(value) as max_value
-FROM time_series
-WHERE value > threshold
-GROUP BY time_series_id
+# SELECT time_series_id, AVG(value) as avg_value, MAX(value) as max_value
+# FROM time_series
+# WHERE value > threshold
+# GROUP BY time_series_id
 
 
 # Create a directed graph
