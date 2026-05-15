@@ -1,3 +1,7 @@
+---
+canonical_link: "https://medium.com/p/7cb547d549da"
+---
+
 # Graph Database Methods for Time Series Time series data, traditionally stored in relational or
 time-series-specific databases, can also benefit from the flexibility and...
 
@@ -98,4 +102,4 @@ Graph-based time series data can be visualized with libraries like NetworkX or G
 ### Key Takeaways
 Graph databases provide a unique approach to time series data, especially when relationships and dependencies are critical. While they may not replace traditional time series databases, they offer powerful tools for exploratory queries, relationship modeling, and advanced analysis.
 
-By combining graph and time series techniques, you can unlock new insights into interconnected systems, making them ideal for IoT, finance, supply chain, and beyond. Explore graph databases like Neo4j or TigerGraph for your next time series project! [View original.](https://medium.com/p/7cb547d549da)
+By combining graph and time series techniques, you can unlock new insights into interconnected systems, making them ideal for IoT, finance, supply chain, and beyond. Explore graph databases like Neo4j or TigerGraph for your next time series project!
