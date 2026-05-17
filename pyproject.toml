@@ -1,0 +1,20 @@
+[project]
+name = "graph-database-methods-for-time-series"
+version = "0.1.0"
+description = "Companion code for Medium article: graph database methods for time series"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "matplotlib>=3.10.9",
+    "networkx>=3.4.0",
+]
+
+[tool.uv]
+package = false
+
+[tool.ruff]
+target-version = "py312"
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP"]
