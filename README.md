@@ -11,14 +11,7 @@ Time series data, traditionally stored in relational or time-series-specific dat
 
 - Time Nodes: Represent individual timestamps or time intervals. - Entity Nodes: Represent entities associated with the time series (e.g., sensors, devices, financial instruments).
 
-## About
 
-Place the code for this article in this repository.
-The original article export is saved as `article.md`.
-
-## Files
-
-Add your `.ipynb`, `.py`, `.yaml`, `.js`, `.ts`, or other project files here.
 
 ## Disclaimer
 
