@@ -1,0 +1,20 @@
+Article series (Sensor1, 3 hourly readings)
+  Nodes: 4 (1 Sensor, 3 Time)
+  Edges: 5 (2 NEXT, 3 MEASURES, 0 RELATES_TO)
+  Temporal chain: 2023-01-01T00:00 -> 2023-01-01T01:00 -> 2023-01-01T02:00
+  MATCH (t:Time) WHERE t.value > 110:
+    no rows
+
+Simulated IoT network (3 sensors x 24 hourly readings, seed 0)
+  Nodes: 75 (3 Sensor, 72 Time)
+  Edges: 143 (69 NEXT, 72 MEASURES, 2 RELATES_TO)
+  MATCH (t:Time) WHERE t.value > 110:
+    sensor_id        timestamp  value
+      Sensor2 2023-01-01T20:00  116.9
+  SELECT time_series_id, AVG(value), MAX(value) ... GROUP BY time_series_id:
+    time_series_id  avg_value  max_value
+           Sensor2      116.9      116.9
+  Sensors downstream of each anomalous sensor (RELATES_TO):
+    Sensor2: Sensor3
+
+Figure: figures/time_series_graph.png
